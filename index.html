@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MOE MISTO | Urban Style</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&family=VT323&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="container header-flex">
+        <a href="index.html" class="logo">
+          <span class="pixel-font orange-text">MOE MICTO</span>
+          <span class="sub-logo">Kyiv • Lviv • Kharkiv</span>
+        </a>
+
+        <nav class="nav-menu">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+
+            <li class="dropdown">
+              <a href="collections.html" class="dropdown-trigger"
+                >Collections ▾</a
+              >
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="collections.html?filter=kyiv">Kyiv Collection</a>
+                </li>
+                <li>
+                  <a href="collections.html?filter=lviv">Lviv Collection</a>
+                </li>
+                <li>
+                  <a href="collections.html?filter=kharkiv"
+                    >Kharkiv Collection</a
+                  >
+                </li>
+                <li>
+                  <a href="collections.html?filter=all">All Collections</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <div class="search-box">
+            <input type="text" placeholder="search..." />
+            <button class="search-btn">
+              <img src="assets/icons/search.svg" alt="Search" />
+            </button>
+          </div>
+
+          <a href="favorites.html" class="icon-link">
+            <img src="assets/icons/heart.svg" alt="Wishlist" />
+            <span id="favCount" class="counter-badge">0</span>
+          </a>
+
+          <a href="cart.html" class="icon-link">
+            <img src="assets/icons/cart.svg" alt="Cart" />
+            <span id="cartCount" class="counter-badge">0</span>
+          </a>
+
+          <a href="signup.html" class="icon-link">
+            <img src="assets/icons/user.svg" alt="Account" />
+          </a>
+
+          <button class="burger-btn" aria-label="Open menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero-section">
+      <div class="hero-bg">
+        <img src="assets/img/hero-main-dark.jpg" alt="Kyiv Night View" />
+        <div class="overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <h1 class="pixel-font">UKRAINE'S SOUL, CRAFTED FOR YOU</h1>
+        <p class="hero-subtitle">
+          Elevate your style with unique merchandise<br />
+          celebrating Ukrainian urban essence.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="collections.html?filter=kyiv" class="hero-btn"
+            >Kyiv Collection</a
+          >
+          <a href="collections.html?filter=lviv" class="hero-btn"
+            >Lviv Designs</a
+          >
+          <a href="collections.html?filter=kharkiv" class="hero-btn"
+            >Kharkiv Gear</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="city-carousel-section">
+      <div class="carousel-wrapper">
+        <div class="city-slide active">
+          <div class="slide-content">
+            <span class="inspired-label">Inspired by...</span>
+            <div class="slide-header">
+              <h2 class="city-title pixel-font blue-text">KYIV</h2>
+              <img
+                src="assets/icons/icon-kyiv-outline.svg"
+                alt="Kyiv"
+                class="city-icon"
+              />
+            </div>
+            <p class="slide-desc">
+              Kyiv's diverse urban art culture, spanning monumental murals on
+              Soviet-era buildings to intricate stencil work in its creative
+              districts, deeply inspires our collection. The city's streets are
+              alive with stories and statements.
+            </p>
+            <a href="collections.html?filter=kyiv" class="carousel-link-btn"
+              >Explore city collection →</a
+            >
+
+            <div class="carousel-controls">
+              <button class="nav-arrow prev-slide">
+                <img src="assets/icons/chevron.svg" alt="Prev" />
+              </button>
+              <div class="pagination-lines">
+                <span class="line active"></span><span class="line"></span
+                ><span class="line"></span>
+              </div>
+              <button class="nav-arrow next-slide">
+                <img src="assets/icons/chevron.svg" alt="Next" />
+              </button>
+            </div>
+          </div>
+          <div class="slide-image">
+            <img src="assets/img/collage-kyiv.png" alt="Kyiv Collage" />
+          </div>
+        </div>
+
+        <div class="city-slide">
+          <div class="slide-content">
+            <span class="inspired-label">Inspired by...</span>
+            <div class="slide-header">
+              <h2 class="city-title pixel-font blue-text">LVIV</h2>
+              <img
+                src="assets/icons/icon-lviv-outline.svg"
+                alt="Lviv"
+                class="city-icon"
+              />
+            </div>
+            <p class="slide-desc">
+              Lviv's vibrant street art scene, from hidden murals to artistic
+              graffiti adorning ancient walls, offers endless inspiration. We
+              capture the city's unique artistic pulse, transforming its
+              street-level creativity into wearable art.
+            </p>
+            <a href="collections.html?filter=lviv" class="carousel-link-btn"
+              >Explore city collection →</a
+            >
+
+            <div class="carousel-controls">
+              <button class="nav-arrow prev-slide">
+                <img src="assets/icons/chevron.svg" alt="Prev" />
+              </button>
+              <div class="pagination-lines">
+                <span class="line"></span><span class="line active"></span
+                ><span class="line"></span>
+              </div>
+              <button class="nav-arrow next-slide">
+                <img src="assets/icons/chevron.svg" alt="Next" />
+              </button>
+            </div>
+          </div>
+          <div class="slide-image">
+            <img src="assets/img/collage-lviv.png" alt="Lviv Collage" />
+          </div>
+        </div>
+
+        <div class="city-slide">
+          <div class="slide-content">
+            <span class="inspired-label">Inspired by...</span>
+            <div class="slide-header">
+              <h2 class="city-title pixel-font blue-text">KHARKIV</h2>
+              <img
+                src="assets/icons/icon-kharkiv-outline.svg"
+                alt="Kharkiv"
+                class="city-icon"
+              />
+            </div>
+            <p class="slide-desc">
+              Kharkiv's distinctive urban art, from bold modern installations to
+              intricate street murals, deeply inspires our collection. The
+              city's innovative spirit thrives in its creative districts.
+            </p>
+            <a href="collections.html?filter=kharkiv" class="carousel-link-btn"
+              >Explore city collection →</a
+            >
+
+            <div class="carousel-controls">
+              <button class="nav-arrow prev-slide">
+                <img src="assets/icons/chevron.svg" alt="Prev" />
+              </button>
+              <div class="pagination-lines">
+                <span class="line"></span><span class="line"></span
+                ><span class="line active"></span>
+              </div>
+              <button class="nav-arrow next-slide">
+                <img src="assets/icons/chevron.svg" alt="Next" />
+              </button>
+            </div>
+          </div>
+          <div class="slide-image">
+            <img src="assets/img/collage-kharkiv.png" alt="Kharkiv Collage" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bestsellers-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="header-left">
+            <h2 class="pixel-font blue-text">BESTSELLERS</h2>
+            <div class="gender-filters">
+              <button class="g-filter-btn" data-gender="male">Male</button>
+              <button class="g-filter-btn" data-gender="female">Female</button>
+              <button class="g-filter-btn active" data-gender="all">All</button>
+            </div>
+          </div>
+          <a href="collections.html" class="see-all-link"
+            >See all collections →</a
+          >
+        </div>
+        <div class="product-grid" id="bestsellersGrid"></div>
+      </div>
+    </section>
+
+    <section class="promo-section">
+      <div class="promo-bg-wrapper">
+        <picture>
+          <source
+            media="(max-width: 900px)"
+            srcset="assets/img/banner-mobile.png"
+          />
+          <img
+            src="assets/img/banner-desktop.png"
+            alt="Independence Day Banner"
+            class="promo-img"
+          />
+        </picture>
+      </div>
+
+      <div class="promo-content">
+        <h2 class="promo-title">HAPPY INDEPENDENCE DAY!</h2>
+        <p class="promo-text">
+          Get a special promo code on all merchandise featuring Kharkiv, Kyiv,
+          and Lviv. Honor the spirit of Ukraine with every purchase. Find your
+          unique piece today!
+        </p>
+        <a href="#" class="promo-btn"> Get your promocode &rarr; </a>
+      </div>
+    </section>
+    <section class="shop-city-section">
+      <div class="container">
+        <div class="city-toggles">
+          <div class="toggle-item">
+            <input
+              type="radio"
+              name="citySelector"
+              id="city-kyiv"
+              value="kyiv"
+              checked
+            />
+            <label for="city-kyiv" class="pixel-font">KYIV</label>
+          </div>
+          <div class="toggle-item">
+            <input
+              type="radio"
+              name="citySelector"
+              id="city-lviv"
+              value="lviv"
+            />
+            <label for="city-lviv" class="pixel-font">LVIV</label>
+          </div>
+          <div class="toggle-item">
+            <input
+              type="radio"
+              name="citySelector"
+              id="city-kharkiv"
+              value="kharkiv"
+            />
+            <label for="city-kharkiv" class="pixel-font">KHARKIV</label>
+          </div>
+        </div>
+
+        <div class="city-shop-layout">
+          <div class="city-featured-img">
+            <img
+              id="dynamicCityImg"
+              src="assets/img/collage-kyiv.png"
+              alt="City Vibe"
+            />
+          </div>
+
+          <div class="city-products-col">
+            <div class="city-info-block">
+              <h3 id="dynamicCityTitle">KYIV COLLECTION</h3>
+              <p id="dynamicCityDesc">
+                The heartbeat of Ukraine. Our Kyiv collection features brutalist
+                aesthetics mixed with modern street art vibes.
+              </p>
+            </div>
+
+            <div class="mini-grid" id="cityDynamicGrid"></div>
+
+            <a href="collections.html" class="view-all-btn"
+              >View All Products →</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="social-section">
+      <div class="container">
+        <h2 class="pixel-font social-title">JOIN US ON SOCIAL MEDIA</h2>
+        <div class="social-icons">
+          <a href="#" class="social-link" aria-label="TikTok">
+            <img src="assets/icons/tiktok.svg" alt="TikTok" />
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <img src="assets/icons/facebook.svg" alt="Facebook" />
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <img src="assets/icons/instagram.svg" alt="Instagram" />
+          </a>
+          <a href="#" class="social-link" aria-label="Telegram">
+            <img src="assets/icons/telegram.svg" alt="Telegram" />
+          </a>
+        </div>
+      </div>
+    </section>
+    <footer class="main-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-col brand-col">
+            <a href="#" class="footer-logo pixel-font">MOE MICTO</a>
+            <p class="footer-desc">
+              Ukrainian urban aesthetics translated into fashion. Wear your city
+              with pride.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-title">SHOP</h4>
+            <ul class="footer-links">
+              <li>
+                <a href="collections.html?filter=kyiv">Kyiv Collection</a>
+              </li>
+              <li>
+                <a href="collections.html?filter=lviv">Lviv Collection</a>
+              </li>
+              <li>
+                <a href="collections.html?filter=kharkiv">Kharkiv Collection</a>
+              </li>
+              <li><a href="bestsellers.html">Bestsellers</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-title">INFO</h4>
+            <ul class="footer-links">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Shipping & Returns</a></li>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col subscribe-col">
+            <h4 class="footer-title">STAY IN THE LOOP</h4>
+            <p class="footer-sub-text">
+              Subscribe to get special offers, free giveaways, and
+              once-in-a-lifetime deals.
+            </p>
+            <form class="footer-form">
+              <input type="email" placeholder="Enter your email" required />
+              <button type="submit">→</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2023 MOE MISTO. All rights reserved.</p>
+          <div class="payment-methods">
+            <span>Visa</span> • <span>Mastercard</span> • <span>Apple Pay</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

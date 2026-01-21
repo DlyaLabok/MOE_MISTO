@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MOE MISTO | Wishlist</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&family=VT323&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="container header-flex">
+        <a href="index.html" class="logo">
+          <span class="pixel-font orange-text">MOE MICTO</span>
+          <span class="sub-logo">Kyiv • Lviv • Kharkiv</span>
+        </a>
+
+        <nav class="nav-menu">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+
+            <li class="dropdown">
+              <a href="collections.html" class="dropdown-trigger"
+                >Collections ▾</a
+              >
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="collections.html?filter=kyiv">Kyiv Collection</a>
+                </li>
+                <li>
+                  <a href="collections.html?filter=lviv">Lviv Collection</a>
+                </li>
+                <li>
+                  <a href="collections.html?filter=kharkiv"
+                    >Kharkiv Collection</a
+                  >
+                </li>
+                <li>
+                  <a href="collections.html?filter=all">All Collections</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <div class="search-box">
+            <input type="text" placeholder="search..." />
+            <button class="search-btn">
+              <img src="assets/icons/search.svg" alt="Search" />
+            </button>
+          </div>
+
+          <a href="favorites.html" class="icon-link">
+            <img src="assets/icons/heart.svg" alt="Wishlist" />
+            <span id="favCount" class="counter-badge">0</span>
+          </a>
+
+          <a href="cart.html" class="icon-link">
+            <img src="assets/icons/cart.svg" alt="Cart" />
+            <span id="cartCount" class="counter-badge">0</span>
+          </a>
+
+          <a href="signup.html" class="icon-link">
+            <img src="assets/icons/user.svg" alt="Account" />
+          </a>
+
+          <button class="burger-btn" aria-label="Open menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main
+      class="container"
+      style="padding-top: 100px; padding-bottom: 80px; min-height: 60vh"
+    >
+      <h1 class="pixel-font page-title blue-text">YOUR WISHLIST</h1>
+
+      <div class="product-grid" id="favoritesGrid">
+        <p>Your wishlist is empty yet.</p>
+      </div>
+    </main>
+
+    <footer class="main-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-col brand-col">
+            <a href="#" class="footer-logo pixel-font">MOE MICTO</a>
+            <p class="footer-desc">
+              Ukrainian urban aesthetics translated into fashion. Wear your city
+              with pride.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-title">SHOP</h4>
+            <ul class="footer-links">
+              <li>
+                <a href="collections.html?filter=kyiv">Kyiv Collection</a>
+              </li>
+              <li>
+                <a href="collections.html?filter=lviv">Lviv Collection</a>
+              </li>
+              <li>
+                <a href="collections.html?filter=kharkiv">Kharkiv Collection</a>
+              </li>
+              <li><a href="bestsellers.html">Bestsellers</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-title">INFO</h4>
+            <ul class="footer-links">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Shipping & Returns</a></li>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col subscribe-col">
+            <h4 class="footer-title">STAY IN THE LOOP</h4>
+            <p class="footer-sub-text">
+              Subscribe to get special offers, free giveaways, and
+              once-in-a-lifetime deals.
+            </p>
+            <form class="footer-form">
+              <input type="email" placeholder="Enter your email" required />
+              <button type="submit">→</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2023 MOE MISTO. All rights reserved.</p>
+          <div class="payment-methods">
+            <span>Visa</span> • <span>Mastercard</span> • <span>Apple Pay</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
